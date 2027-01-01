@@ -87,6 +87,11 @@ python travel_planner.py --date "2027-03-15"
 | `2027-03-15_travel_plan.md` | 최종 여행 리포트 |
 | `2027-03-15_raw.json` | 원본 데이터 |
 
+저장소에는 실제 API로 실행한 예시 두 개가 들어 있습니다. 이 날짜로 처음부터 실행해 보려면 `--refresh`를 붙입니다.
+
+- [2027-03-15, 지역 1곳](results/2027-03-15_travel_plan.md)
+- [2027-10-09, 지역 2곳](results/2027-10-09_travel_plan.md)
+
 원본 JSON의 구조입니다.
 
 | 키 | 내용 |
