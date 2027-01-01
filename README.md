@@ -35,7 +35,7 @@ pip install -r requirements.txt
 | 이름 | 받는 곳 |
 |---|---|
 | `OPENAI_API_KEY` | Codyssey API의 OpenAI 방식 키 |
-| `KAKAO_REST_API_KEY` | [Kakao Developers](https://developers.kakao.com)에서 앱을 만든 뒤 받는 REST API 키. 앱 관리 페이지의 [카카오맵] > [사용 설정]을 ON으로 바꿔야 합니다. |
+| `KAKAO_REST_API_KEY` | [Kakao Developers](https://developers.kakao.com) 앱의 REST API 키. 앱 관리 페이지의 [카카오맵] > [사용 설정]이 ON이어야 합니다. 무료 쿼터는 계정에서 처음 켠 앱에만 있으므로, 이미 켠 앱이 있으면 그 앱의 키를 씁니다. |
 
 **방법 1. `.env` 파일**
 
