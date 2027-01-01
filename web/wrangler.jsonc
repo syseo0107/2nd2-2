@@ -1,0 +1,9 @@
+// Cloudflare Workers 설정. public/ 의 미션 설명 웹페이지를 https://2nd2-2.uxdbea.com 에 올린다.
+{
+  "name": "2nd2-2",
+  "compatibility_date": "2026-12-17",
+  "assets": { "directory": "public" },
+  "routes": [{ "pattern": "2nd2-2.uxdbea.com", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false
+}

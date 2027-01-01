@@ -16,7 +16,7 @@ flowchart LR
 | LLM | OpenAI 방식 API (기본 주소는 Codyssey API, 기본 모델은 `gpt-5.4-mini`) |
 | 장소 검색 | Kakao Local, 키워드로 장소 검색 |
 
-미션 내용과 실행 과정을 그림으로 보려면 [미션 설명 웹페이지](https://uxdbea.com/2nd2-2/)를 엽니다. 페이지의 원본은 `index.html`입니다.
+미션 내용과 실행 과정을 그림으로 보려면 [미션 설명 웹페이지](https://2nd2-2.uxdbea.com/)를 엽니다. 페이지의 원본은 `web/`에 있고, `main`에 올리면 Cloudflare가 자동으로 배포합니다.
 
 ## 설치
 
@@ -130,7 +130,7 @@ python travel_planner.py --date "2027-03-15"
 | `planner/llm.py` | 프롬프트, 1차 추천 JSON 검사, 리포트 요청 |
 | `planner/places.py` | 카카오 맛집 검색 |
 | `planner/report.py` | Markdown 리포트 조립 |
-| `index.html` | 미션 설명 웹페이지. 프로그램 실행에는 쓰이지 않습니다. |
+| `web/` | 미션 설명 웹페이지. 프로그램 실행에는 쓰이지 않습니다. |
 | `docs/개념정리.md` | 과제 목표 네 가지를 이 코드로 설명한 문서 |
 
 테스트는 가짜 API 응답을 쓰므로 키 없이 돌아갑니다.
